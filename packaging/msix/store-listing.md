@@ -33,7 +33,19 @@ one. Rules that shaped it (Store Policies 7.20):
 
 ## Submission options — restricted capability (runFullTrust, ≤ 500 karakter)
 
-> MediaGrab is a desktop (Win32) app. It runs a local web server (bundled Python) opened in the user's browser, and starts helper programs shipped in the package: ffmpeg to merge audio/video and convert to MP3, and Deno to read media formats. It saves downloads to a user-chosen folder and shows a tray icon. This is not possible in an AppContainer. It installs no drivers or services, never elevates, and runs no code from outside the package.
+> MediaGrab is a Win32 desktop app. It runs a local Python server and opens the default browser. It uses runFullTrust to launch bundled FFmpeg for media processing and bundled Deno for JavaScript challenges, show a Windows notification area icon, and save downloads to a user-selected folder. It runs as the current user without requesting administrator privileges.
+
+## Additional Testing Info — Notes for Certification
+
+```
+MediaGrab 2.5.4 updates the bundled download engine to yt-dlp 2026.12.06 and its JavaScript helper to yt-dlp-ejs 0.9.0. Fresh installs need no account or sign-in. An internet connection is required to resolve and download media.
+
+1. Launch MediaGrab from Start. It opens the default browser when the local server starts. If needed, select Open MediaGrab from the notification area icon.
+2. Paste https://www.youtube.com/watch?v=YE7VzlLtp-4 (Big Buck Bunny by Blender, CC BY) into the URL field and click Resolve.
+3. Under Audio, click M4A to start the download. Wait for it to finish and open History to confirm the file appears. The default folder is Downloads\MediaGrab.
+
+To exit, choose Quit MediaGrab from the notification area icon. Updates to the bundled components are delivered through Microsoft Store.
+```
 
 ---
 
@@ -73,9 +85,7 @@ Ekran görüntülerindeki filmler: Big Buck Bunny, Sintel, Tears of Steel, Sprin
 
 **Bu sürümdeki yenilikler**
 
-> • Düzeltme: Bazı uzun videolar indirmenin ortasında "No such file or directory" hatasıyla duruyordu; artık sonuna kadar iniyor.
-> • Ayarlar → Geri Bildirim'e "Yardım ve Destek" bağlantısı eklendi: sık karşılaşılan sorunların çözümleri ve e-posta ile iletişim.
-> • İndirme motoru (yt-dlp) ve diğer bileşenler güncellendi.
+> İndirme motoru ve sitelere erişimde kullandığı yardımcı bileşen güncellendi.
 
 **Ürün özellikleri** (en fazla 20, her biri ≤ 200 karakter)
 
@@ -148,9 +158,7 @@ Films shown in the screenshots: Big Buck Bunny, Sintel, Tears of Steel, Spring, 
 
 **What's new in this version**
 
-> • Fix: some long videos stopped partway through with a "No such file or directory" error; they now download to the end.
-> • A "Help & Support" link in Settings → Feedback: fixes for common problems and e-mail contact.
-> • The download engine (yt-dlp) and other components have been updated.
+> Updated the download engine and the component it uses to access media sites.
 
 **Product features** (up to 20, each ≤ 200 characters)
 

@@ -11,6 +11,12 @@ This file lists notable changes to MediaGrab, by release.
 
 ## Türkçe
 
+### [2.5.4] — 2026-12-06
+
+#### Değiştirilen
+
+- **Paketlenen indirme motoru güncellendi** — yt-dlp 2026.12.06 ve YouTube için kullandığı yt-dlp-ejs 0.9.0.
+
 ### [2.5.3] — 2026-11-24
 
 Yardım ve destek sayfası.
@@ -424,6 +430,12 @@ Kurulum ve güven sürümü: Windows'ta MediaGrab artık tek bir kurulum dosyas�
 ---
 
 ## English
+
+### [2.5.4] — 2026-12-06
+
+#### Changed
+
+- **Updated the bundled download engine** to yt-dlp 2026.12.06 and its yt-dlp-ejs 0.9.0 component for YouTube.
 
 ### [2.5.3] — 2026-11-24
 
