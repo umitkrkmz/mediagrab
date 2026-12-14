@@ -38,7 +38,7 @@ one. Rules that shaped it (Store Policies 7.20):
 ## Additional Testing Info — Notes for Certification
 
 ```
-MediaGrab 2.5.4 updates the bundled download engine to yt-dlp 2026.12.06 and its JavaScript helper to yt-dlp-ejs 0.9.0. Fresh installs need no account or sign-in. An internet connection is required to resolve and download media.
+MediaGrab 2.5.5 updates the bundled download engine to yt-dlp 2026.12.12. Fresh installs need no account or sign-in. An internet connection is required to resolve and download media.
 
 1. Launch MediaGrab from Start. It opens the default browser when the local server starts. If needed, select Open MediaGrab from the notification area icon.
 2. Paste https://www.youtube.com/watch?v=YE7VzlLtp-4 (Big Buck Bunny by Blender, CC BY) into the URL field and click Resolve.
@@ -85,7 +85,7 @@ Ekran görüntülerindeki filmler: Big Buck Bunny, Sintel, Tears of Steel, Sprin
 
 **Bu sürümdeki yenilikler**
 
-> İndirme motoru ve sitelere erişimde kullandığı yardımcı bileşen güncellendi.
+> İndirme motoru güncellendi.
 
 **Ürün özellikleri** (en fazla 20, her biri ≤ 200 karakter)
 
@@ -158,7 +158,7 @@ Films shown in the screenshots: Big Buck Bunny, Sintel, Tears of Steel, Spring, 
 
 **What's new in this version**
 
-> Updated the download engine and the component it uses to access media sites.
+> Updated the download engine.
 
 **Product features** (up to 20, each ≤ 200 characters)
 
