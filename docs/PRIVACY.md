@@ -8,7 +8,7 @@ Son güncelleme / Last updated: 2026-11-07
 
 ## Türkçe
 
-MediaGrab, kendi bilgisayarınızda çalışan bir medya indirme ve arşivleme uygulamasıdır. Bu politika Microsoft Store sürümü, GitHub sürümü ve Docker sürümü için geçerlidir.
+MediaGrab, kendi bilgisayarınızda çalışan bir medya indirme ve arşivleme uygulamasıdır. Bu politika GitHub ve Docker sürümleri ile daha önce Microsoft Store üzerinden dağıtılan sürüm için geçerlidir.
 
 ### Kısaca
 
@@ -26,7 +26,7 @@ Uygulama yalnızca çalışması için gereken şeyleri, kendi veri klasöründe
 - **Uzaktan erişim şifresi** (açarsanız): şifrenin kendisi değil, yalnızca geri çevrilemez bir özeti (PBKDF2) saklanır. Oturumlar yalnızca bellekte tutulur.
 - **Çerezler** (açarsanız): yalnızca çerez *kaynağı* saklanır (tarayıcı adı ya da bir `cookies.txt` yolu). Bir `cookies.txt` yüklerseniz kopyası uygulamanın veri klasöründe durur. Çerezler yalnızca ilgili siteye istek yapılırken kullanılır; başka hiçbir yere gönderilmez.
 
-Microsoft Store sürümünde bu veriler Windows'un uygulamaya ayırdığı klasördedir ve **uygulamayı kaldırdığınızda silinir**. İndirdiğiniz dosyalar seçtiğiniz klasörde kalır. Ayarlarınızı Ayarlar sayfasından dışa aktarıp yedekleyebilirsiniz.
+Eski Microsoft Store sürümü hâlâ kuruluysa bu veriler Windows'un uygulamaya ayırdığı klasördedir ve **uygulamayı kaldırdığınızda silinir**. İndirdiğiniz dosyalar seçtiğiniz klasörde kalır. Ayarlarınızı Ayarlar sayfasından dışa aktarıp yedekleyebilirsiniz.
 
 ### Uygulamanın kurduğu ağ bağlantıları
 
@@ -36,7 +36,7 @@ Microsoft Store sürümünde bu veriler Windows'un uygulamaya ayırdığı klas�
 
 ### Paylaşım
 
-Geliştirici hiçbir veriyi toplamaz; dolayısıyla satmaz, kiralamaz veya üçüncü taraflarla paylaşmaz. Microsoft Store sürümünü satın aldığınızda ödeme ve lisans işlemlerini Microsoft yürütür; bu bilgiler Microsoft'un gizlilik bildirimine tabidir ve geliştiriciyle kişisel olarak paylaşılmaz.
+Geliştirici kişisel veri toplamaz veya paylaşmaz. Uygulama Microsoft Store'da sunulduğu dönemde ödeme ve lisans işlemleri Microsoft'un gizlilik bildirimine tabiydi.
 
 ### Çocuklar
 
@@ -50,7 +50,7 @@ Bu politika değişirse yeni hâli bu sayfada, tarihiyle yayımlanır. Soruları
 
 ## English
 
-MediaGrab is a media download and archiving app that runs on your own computer. This policy covers the Microsoft Store version, the GitHub version and the Docker version.
+MediaGrab is a media download and archiving app that runs on your own computer. This policy covers the GitHub and Docker versions and the version previously distributed through Microsoft Store.
 
 ### In short
 
@@ -68,7 +68,7 @@ The app stores only what it needs to work, in its own data folder:
 - **Remote access password** (if you turn it on): never the password itself, only a one-way hash (PBKDF2). Sessions are kept in memory only.
 - **Cookies** (if you turn them on): only the cookie *source* is stored (a browser name or a path to a `cookies.txt`). If you upload a `cookies.txt`, a copy is kept in the app's data folder. Cookies are used only for requests to the matching site and are sent nowhere else.
 
-In the Microsoft Store version this data lives in the folder Windows sets aside for the app and **is deleted when you uninstall it**. Your downloaded files stay in the folder you chose. You can export your settings from the Settings page as a backup.
+If you still have the Microsoft Store version installed, this data lives in the folder Windows sets aside for the app and **is deleted when you uninstall it**. Your downloaded files stay in the folder you chose. You can export your settings from the Settings page as a backup.
 
 ### Network connections the app makes
 
@@ -78,7 +78,7 @@ In the Microsoft Store version this data lives in the folder Windows sets aside 
 
 ### Sharing
 
-The developer collects no data, so it is not sold, rented or shared with third parties. When you buy the Microsoft Store version, Microsoft handles payment and licensing; that information is covered by Microsoft's privacy statement and is not shared with the developer personally.
+The developer does not collect or share personal data. While the app was available through Microsoft Store, Microsoft's privacy statement applied to payment and licensing.
 
 ### Children
 

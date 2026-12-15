@@ -80,10 +80,7 @@ def base_env(monkeypatch, clean_port_env, uvicorn_calls, thread_calls):
 
 
 def test_works_from_the_data_folder_not_the_starting_directory(base_env, monkeypatch, tmp_path):
-    # NOTE: a Store (MSIX) app starts in C:\Windows\System32, and yt-dlp's
-    # format test writes a temp file into the working directory - so HLS-only
-    # YouTube downloads failed with "Permission denied: ...System32\tmp....tmp"
-    # in the Store build only. main() must move to the (writable) data folder.
+    # yt-dlp can write format-test files to the working directory.
     data = tmp_path / "data"
     start = tmp_path / "start"
     start.mkdir()

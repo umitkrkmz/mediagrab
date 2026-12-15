@@ -122,7 +122,6 @@ UI = {
         ),
         "deps_update_btn": "Tümünü Güncelle",
         "settings_deps_docker_hint": "Docker'da paketler imaja gömülü — güncellemek için yeni bir imaj çekip container'ı yeniden oluşturun (docker pull + docker compose up -d).",
-        "settings_deps_store_hint": "Microsoft Store sürümünde paketler MediaGrab ile birlikte gelir ve Store güncellemeleriyle yenilenir; buradan ayrıca güncellenmez.",
         "settings_backup_title": "Yedekle",
         "settings_backup_hint": "Ayarlarınızı ve kanal takip listenizi tek bir dosyaya kaydedin; başka bir bilgisayara veya Raspberry Pi'ye geçerken bu dosyayı içe aktarın.",
         "settings_backup_password_warning": "Uzaktan erişim şifreniz yedeğe dahil edilmez - yeni cihazda şifreyi yeniden belirlemeniz gerekir.",
@@ -131,10 +130,10 @@ UI = {
         "settings_feedback_title": "Geri Bildirim",
         "settings_feedback_hint": (
             "Yardım, sık karşılaşılan sorunların çözümleri ve e-posta ile iletişim destek sayfasında. "
-            "Hata bildirmek ya da özellik önermek için GitHub'ı da kullanabilirsiniz."
+            "Önceki sorun bildirimlerine GitHub'dan bakabilirsiniz."
         ),
         "settings_support_btn": "Yardım ve Destek",
-        "settings_feedback_btn": "Hata Bildir / Özellik Öner",
+        "settings_feedback_btn": "GitHub Sorun Arşivi",
         "settings_diagnostics_btn": "Tanılama bilgisini kopyala",
         "settings_diagnostics_hint": (
             "Hata bildirirken bunu yapıştırın: MediaGrab, yt-dlp ve ffmpeg sürümleri, işletim sistemi, "
@@ -370,7 +369,6 @@ UI = {
         "settings_deps_hint": "The Python packages MediaGrab uses, compared against the latest on PyPI.",
         "deps_update_btn": "Update All",
         "settings_deps_docker_hint": "In Docker, packages are baked into the image — to update, pull a new one and recreate the container (docker pull + docker compose up -d).",
-        "settings_deps_store_hint": "In the Microsoft Store version, packages come with MediaGrab and are refreshed by its Store updates; they aren't updated separately here.",
         "settings_backup_title": "Backup",
         "settings_backup_hint": "Save your settings and followed-channel list to one file; import it when moving to another computer or a Raspberry Pi.",
         "settings_backup_password_warning": "Your remote-access password is not included in the backup - you'll need to set it again on the new device.",
@@ -379,10 +377,10 @@ UI = {
         "settings_feedback_title": "Feedback",
         "settings_feedback_hint": (
             "Help, fixes for common problems and e-mail contact are on the support page. "
-            "You can also report a bug or suggest a feature on GitHub."
+            "You can browse past issue reports on GitHub."
         ),
         "settings_support_btn": "Help & Support",
-        "settings_feedback_btn": "Report a Bug / Suggest a Feature",
+        "settings_feedback_btn": "GitHub Issue Archive",
         "settings_diagnostics_btn": "Copy diagnostic info",
         "settings_diagnostics_hint": (
             "Paste this into a bug report: MediaGrab, yt-dlp and ffmpeg versions, OS, install type and "

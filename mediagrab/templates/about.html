@@ -7,6 +7,16 @@
   <h1>{% if lang == "en" %}About MediaGrab{% else %}MediaGrab Hakkında{% endif %}</h1>
 </div>
 
+<p class="settings-hint">
+  {% if lang == "en" %}
+  <strong>This is the version of MediaGrab kept in the public GitHub archive.</strong>
+  Active development of this version has ended.
+  {% else %}
+  <strong>Bu, MediaGrab’ın herkese açık GitHub arşiv sürümüdür.</strong>
+  Bu sürümün aktif geliştirmesi sona erdi.
+  {% endif %}
+</p>
+
 {% if lang == "en" %}
 <p class="settings-hint">
   MediaGrab is a local, personal-use video/audio downloader — paste a link, pick a quality, download it. It runs entirely on your own machine: no account, no cloud, no database. Under the hood it's a small FastAPI app that wraps <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a>, the same engine that powers most YouTube-downloader tools.
@@ -47,14 +57,14 @@
 </div>
 
 <div class="settings-section">
-  <div class="section-title">{% if lang == "en" %}Contribute or report an issue{% else %}Katkıda bulunun veya sorun bildirin{% endif %}</div>
+  <div class="section-title">{% if lang == "en" %}Help and support{% else %}Yardım ve destek{% endif %}</div>
   {% if lang == "en" %}
   <p class="settings-hint">
-    Need help? The <a href="https://github.com/umitkrkmz/mediagrab/blob/master/SUPPORT.md" target="_blank" rel="noopener">help &amp; support page</a> has fixes for common problems and e-mail contact. Found a bug or have an idea? Use the <a href="https://github.com/umitkrkmz/mediagrab/issues/new/choose" target="_blank" rel="noopener">issue templates</a> on GitHub. Looking to contribute code? Start with <a href="https://github.com/umitkrkmz/mediagrab/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>.
+    Need help? The <a href="https://github.com/umitkrkmz/mediagrab/blob/master/SUPPORT.md" target="_blank" rel="noopener">help &amp; support page</a> has fixes for common problems and e-mail contact. Past issue reports are available in the <a href="https://github.com/umitkrkmz/mediagrab/issues" target="_blank" rel="noopener">GitHub issue archive</a>.
   </p>
   {% else %}
   <p class="settings-hint">
-    Yardıma mı ihtiyacınız var? <a href="https://github.com/umitkrkmz/mediagrab/blob/master/SUPPORT.md" target="_blank" rel="noopener">Yardım ve destek sayfasında</a> sık karşılaşılan sorunların çözümleri ve e-posta ile iletişim var. Bir hata mı buldunuz, bir fikriniz mi var? GitHub'daki <a href="https://github.com/umitkrkmz/mediagrab/issues/new/choose" target="_blank" rel="noopener">hazır şablonları</a> kullanın. Kod katkısı yapmak isterseniz <a href="https://github.com/umitkrkmz/mediagrab/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a> ile başlayın.
+    Yardıma mı ihtiyacınız var? <a href="https://github.com/umitkrkmz/mediagrab/blob/master/SUPPORT.md" target="_blank" rel="noopener">Yardım ve destek sayfasında</a> sık karşılaşılan sorunların çözümleri ve e-posta ile iletişim var. Önceki bildirimler <a href="https://github.com/umitkrkmz/mediagrab/issues" target="_blank" rel="noopener">GitHub sorun arşivinde</a> yer alıyor.
   </p>
   {% endif %}
 </div>

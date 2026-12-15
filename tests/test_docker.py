@@ -228,6 +228,19 @@ def test_dependencies_update_still_works_outside_docker(dep_client_settings, mon
     assert res.json()["ok"] is True
 
 
+@pytest.mark.parametrize("in_docker", [True, False])
+def test_ytdlp_update_route_is_available(dep_client_settings, monkeypatch, in_docker):
+    monkeypatch.setattr(app_module, "is_docker", lambda: in_docker)
+    monkeypatch.setattr(app_module, "_ensure_docker_has_a_password", lambda: None)
+    result = {"ok": False, "output": "simulated pip failure"}
+    monkeypatch.setattr(app_module.downloader, "update_ytdlp", lambda: result)
+
+    with TestClient(app_module.app) as client:
+        res = client.post("/api/ytdlp-update")
+
+    assert res.status_code == 200
+    assert res.json() == result
+
 
 @pytest.mark.parametrize("in_docker", [True, False])
 def test_version_routes_report_is_docker(dep_client_settings, monkeypatch, in_docker):

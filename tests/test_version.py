@@ -33,9 +33,20 @@ def test_version_matches_the_newest_changelog_entry(section):
     assert newest == __version__
 
 
-def test_the_about_page_shows_the_version():
+@pytest.mark.parametrize(
+    ("lang", "archive_notice"),
+    [
+        ("tr", "herkese açık GitHub arşiv sürümüdür"),
+        ("en", "public GitHub archive"),
+    ],
+)
+def test_the_about_page_shows_the_version_and_archive_notice(lang, archive_notice):
     with TestClient(app_module.app) as client:
-        assert f"MediaGrab {__version__}" in client.get("/about?lang=en").text
+        response = client.get("/about", params={"lang": lang})
+
+    assert response.status_code == 200
+    assert f"MediaGrab {__version__}" in response.text
+    assert archive_notice in response.text
 
 
 # --- install type ---------------------------------------------------------------

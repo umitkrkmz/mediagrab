@@ -16,16 +16,15 @@ SITE_MAP = ROOT / "maps" / "site-map.md"
 
 
 def _repo_files() -> list[str]:
-    # NOTE: tracked AND untracked-but-not-ignored, so a freshly added file has
-    # to be mapped before it's even committed.
+    # Include untracked files, but skip tracked files deleted in the worktree.
     out = subprocess.run(
-        ["git", "ls-files", "--cached", "--others", "--exclude-standard"],
+        ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
         cwd=ROOT,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
         check=True,
     ).stdout
-    return sorted(line.strip() for line in out.splitlines() if line.strip())
+    return sorted(path for path in out.split("\0") if path and (ROOT / path).is_file())
 
 
 def _directory_rows(text: str) -> set[str]:

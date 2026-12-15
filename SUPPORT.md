@@ -23,8 +23,8 @@ MediaGrab bağımsız bir geliştiricinin işidir; her mesajı okuyorum ve en k�
 
 | Ne için | Nereden |
 |---|---|
-| Soru, sorun, öneri, satın alma | 📧 E-posta: [zeynelumitkorkmaz@gmail.com](mailto:zeynelumitkorkmaz@gmail.com?subject=MediaGrab) |
-| Herkese açık sorun bildirimi | 🐞 [github.com/umitkrkmz/mediagrab/issues](https://github.com/umitkrkmz/mediagrab/issues) — okumak serbest; yeni bildirim için ücretsiz GitHub hesabı gerekir |
+| İletişim | 📧 [zeynelumitkorkmaz@gmail.com](mailto:zeynelumitkorkmaz@gmail.com?subject=MediaGrab) |
+| Önceki sorun bildirimleri | 🐞 [GitHub sorun arşivi](https://github.com/umitkrkmz/mediagrab/issues) |
 | Güvenlik açığı | 🔒 Herkese açık bildirim açmayın; [SECURITY.md](SECURITY.md)'deki yolu izleyin |
 
 Yazarken şunları eklemeniz işimi kolaylaştırır: *Ayarlar → Geri Bildirim → **Tanılama bilgisini kopyala*** ile kopyalanan
@@ -66,14 +66,9 @@ Bağlantı düz HTTP'dir; yalnızca güvendiğiniz ev veya ofis ağınızda kull
 
 ### Microsoft Store sürümü
 
-- **Güncellemeler:** MediaGrab ve içindeki indirme motoru (yt-dlp) Store üzerinden güncellenir. Bir site indirmeyi
-  bozarsa *Microsoft Store → Kitaplık → Güncellemeleri al* ile en son sürümü alın. Store kuralı gereği yt-dlp uygulama
-  içinden ayrıca güncellenmez.
-- **Kaldırma:** uygulamayı kaldırınca ayarlarınız ve takip listeniz silinir; **indirdiğiniz dosyalar kalır.** Ayarları
-  saklamak için önce *Ayarlar → Yedekle* ile dışa aktarın, yeniden kurduktan sonra aynı yerden içe aktarın.
-- **Başka bir bilgisayarda:** satın alma Microsoft hesabınıza bağlıdır; aynı hesapla Store'dan yeniden yükleyin.
-- **Ücretsiz sürüm:** MediaGrab açık kaynaktır; aynı uygulamanın ücretsiz sürümü [GitHub'da](https://github.com/umitkrkmz/mediagrab)
-  durur. Store sürümü tek tıkla kurulum, otomatik güncelleme ve projeye destek içindir.
+Microsoft Store dağıtımı sona erdi. Bu sürüm hâlâ kuruluysa kaldırmadan önce *Ayarlar → Yedekle* bölümünden
+ayarlarınızı ve kanal takip listenizi dışa aktarın. Kaldırınca bu veriler silinir. İndirdiğiniz dosyalar seçtiğiniz
+klasörde kalır. Yedeği [GitHub sürümüne](https://github.com/umitkrkmz/mediagrab/releases/latest) aynı menüden aktarabilirsiniz.
 
 ### Gizlilik
 
@@ -93,8 +88,8 @@ Bildirim alanında mavi **M** simgesi var mı bakın; varsa MediaGrab çalışı
 <details>
 <summary><b>Bir video inmiyor ya da yarıda kalıyor</b></summary>
 
-Siteler zaman zaman değişir ve indirme motorunun güncellenmesi gerekir. Önce Store'dan güncellemeleri alın
-(*Kitaplık → Güncellemeleri al*). Sorun sürerse videonun bağlantısını ve tanılama bilgisini e-postayla gönderin.
+Siteler zaman zaman değişir ve indirme motorunun güncellenmesi gerekir. GitHub ve Docker sürümlerinde
+*Ayarlar → Sürüm Kontrolleri* bölümünden yt-dlp güncellemesini kontrol edin.
 </details>
 
 <details>
@@ -145,8 +140,8 @@ MediaGrab is made by an independent developer; I read every message and try to a
 
 | For | Where |
 |---|---|
-| Questions, problems, ideas, purchases | 📧 E-mail: [zeynelumitkorkmaz@gmail.com](mailto:zeynelumitkorkmaz@gmail.com?subject=MediaGrab) |
-| Public issue reports | 🐞 [github.com/umitkrkmz/mediagrab/issues](https://github.com/umitkrkmz/mediagrab/issues) — free to read; opening a new one needs a free GitHub account |
+| Contact | 📧 [zeynelumitkorkmaz@gmail.com](mailto:zeynelumitkorkmaz@gmail.com?subject=MediaGrab) |
+| Past issue reports | 🐞 [GitHub issue archive](https://github.com/umitkrkmz/mediagrab/issues) |
 | Security issues | 🔒 Please do not open a public issue; follow [SECURITY.md](SECURITY.md) |
 
 It helps to include: the text from *Settings → Feedback → **Copy diagnostic info*** (MediaGrab, yt-dlp and Windows
@@ -187,14 +182,9 @@ The connection is plain HTTP; use it only on a home or office network you trust,
 
 ### Microsoft Store version
 
-- **Updates:** MediaGrab and the download engine inside it (yt-dlp) are updated through the Store. If a site stops
-  working, get the latest version with *Microsoft Store → Library → Get updates*. Because of a Store rule, yt-dlp is not
-  updated separately from inside the app.
-- **Uninstalling:** removing the app deletes your settings and followed channels; **your downloaded files stay.** To
-  keep your settings, export them first in *Settings → Backup* and import them from the same place after reinstalling.
-- **On another PC:** the purchase belongs to your Microsoft account; install it again from the Store with that account.
-- **Free version:** MediaGrab is open source; the free version of the same app is [on GitHub](https://github.com/umitkrkmz/mediagrab).
-  The Store version is for the one-click install, automatic updates and supporting the project.
+Microsoft Store distribution has ended. If you still have that version installed, export your settings and followed
+channels from *Settings → Backup* before uninstalling it. Uninstalling deletes that data. Your downloaded files stay in
+the folder you chose. You can import the backup from the same menu in the [GitHub version](https://github.com/umitkrkmz/mediagrab/releases/latest).
 
 ### Privacy
 
@@ -214,8 +204,8 @@ Look for the blue **M** icon in the notification area; if it is there, MediaGrab
 <details>
 <summary><b>A video does not download, or stops halfway</b></summary>
 
-Sites change from time to time and the download engine then needs an update. First get the updates from the Store
-(*Library → Get updates*). If it keeps happening, e-mail me the video's link and the diagnostic info.
+Sites change from time to time and the download engine then needs an update. In the GitHub and Docker versions,
+check for a yt-dlp update under *Settings → Version Checks*.
 </details>
 
 <details>

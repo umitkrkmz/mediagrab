@@ -107,12 +107,12 @@ own confirmation: `POST .../saved` (`_confirm_saved`).
 | `/api/diagnostics` | GET | `{text}` - plain-text environment summary for bug reports (`app.diagnostics_text`: versions, OS, install type, JS runtime, ffmpeg, cookie MODE, remote access on/off). Never paths, hostname, IP or cookie contents; no network |
 | `/api/stats` | GET | `?period=` day, week or month, `&tz=` minutes east of UTC - `stats.summarize` of `store.get_stats()` (bars for the last 14 days / 12 weeks / 12 months, site + format breakdowns, all-time totals) plus `disk` (`_disk_status`: the downloads folder's drive + the folder's own size) and `backfilling` (one-time import still running) |
 | `/api/stats/reset` | POST | Empty the statistics (`store.reset_stats`); downloaded files are not touched |
-| `/api/mediagrab-version` | GET | Installed MediaGrab (`__version__`) vs the latest GitHub release, `release_url`, `install_type` (`docker`/`installer`/`source` - picks the update instructions shown) |
-| `/api/ytdlp-version` | GET | Installed vs latest yt-dlp, plus `is_docker` / `is_store` (the Store build shows "comes with Store updates" instead of the button) |
-| `/api/ytdlp-update` | POST | `pip install -U yt-dlp`, then restart - 400 in the Microsoft Store build (`paths.is_store_package`) |
+| `/api/mediagrab-version` | GET | Installed MediaGrab (`__version__`) vs the latest GitHub release, `release_url`, and `install_type` (`windows`/`docker-windows`/`docker`/`installer`/`source`) for update instructions |
+| `/api/ytdlp-version` | GET | Installed vs latest yt-dlp, JavaScript runtime status, and `is_docker` |
+| `/api/ytdlp-update` | POST | Update yt-dlp with pip, then restart. Docker installs into the persistent user base |
 | `/api/ffmpeg-version` | GET | ffmpeg/ffprobe versions + install commands |
-| `/api/dependencies` | GET | venv packages vs PyPI, plus `is_docker` / `is_store` |
-| `/api/dependencies-update` | POST | Update all, then restart - 400 in Docker and in the Microsoft Store build |
+| `/api/dependencies` | GET | Installed packages vs PyPI, plus `is_docker` |
+| `/api/dependencies-update` | POST | Update all, then restart. Docker returns 400; these dependencies ship with the image |
 
 ## API — authentication & remote access
 
